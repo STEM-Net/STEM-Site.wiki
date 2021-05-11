@@ -9,3 +9,6 @@ Literature
 * https://www.fs.fed.us/nrs/pubs/jrnl/2019/nrs_2019_hilbert_001.pdf
 * https://books.google.com/books?hl=en&lr=&id=VdI_CQAAQBAJ&oi=fnd&pg=PR3&dq=urban+forestry+outcomes&ots=DSX7-qqCAu&sig=vi08sFTuvaGS3AgUlsk0ictJ3_8#v=onepage&q=urban%20forestry%20outcomes&f=false
 * https://www.sciencedirect.com/science/article/pii/S1618866719306429#
+
+Other Resources
+* https://www.youtube.com/watch?v=ScmK-bKJ4MI&t=2s
