@@ -1,6 +1,7 @@
 Soil Moisture Sensors
 * https://www.amazon.com/Gikfun-Capacitive-Corrosion-Resistant-Detection/dp/B07H3P1NRM
 * https://www.monnit.com/products/sensors/soil-moisture/cb/
+
 Literature
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6864794/
 * https://cdnsciencepub.com/doi/pdf/10.1139/cjfr-2020-0295
