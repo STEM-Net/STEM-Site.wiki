@@ -1,3 +1,7 @@
+# Results
+We are proud to announce that this project has won the first place prize at the Microsoft US 2021 IoT Hack for Sustainability! For more information, visit https://devpost.com/software/stemm-network.
+
+# Summary
 We are a group of San Jose college students working on a project as part of the Microsoft Azure IoT Sustainability Hackathon (https://iotsustainabilityhack.devpost.com/). The competition involves suggesting and building a solution that utilizes internet of things technology to aid in achieving sustainability goals. Our project, which we call the Street Tree Monitoring Network (STEM Net), is a prototype software that aims to reduce urban tree mortality. The software would link a network of soil moisture sensors and provide detailed information to improve urban forestry outcomes.
 
 A brief summary of our project proposal and goals is as follows.
